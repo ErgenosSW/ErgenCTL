@@ -31,11 +31,9 @@ The recovery workflow is designed for a system that no longer starts normally:
 
 When started from a snapshot, ErgenCTL mounts the real base installation and performs repairs there. It does not write changes into the temporary snapshot overlay.
 
-## ErgenOS 1.3 package
+## ErgenOS 1.3.1 package
 
-The ISO uses **ergenctl 1.1.0.dev-13**, with the control-center GUI, hybrid GPU
-diagnostics, post-update verification and Gaming Check.
-See [CHANGELOG.md](CHANGELOG.md).
+ErgenOS 1.3.1 includes **ergenctl 1.1.0.dev-14**. See [CHANGELOG.md](CHANGELOG.md).
 
 `ergenctl verify-update --json` is the diagnostics backend called by ErgenPac;
 it does not replace Pacman or create an additional set of update snapshots.
